@@ -1,8 +1,10 @@
-﻿# Zhipeng He (何志鹏)
+# Zhipeng He (何志鹏)
 
-> Personal academic website of Zhipeng "Zippo" He (何志鹏), School of Mechanical, Medical and Process Engineering, Queensland University of Technology (QUT), Brisbane, Australia. Postdoctoral Fellow at QUT working on privacy-preserving federated AI for healthcare, adversarial robustness for tabular data, and machine learning for energy systems.
+> Personal academic website of Zhipeng "Zippo" He (何志鹏), School of Mechanical, Medical and Process Engineering, Queensland University of Technology (QUT), Brisbane, Australia.
 
-Zhipeng He completed his PhD at QUT in 2026 with the thesis "Building Adversarially Robust Predictive Systems for Tabular Data", supervised by Chun Ouyang, Alistair Barros and Catarina Moreira. He now works on AI-To-Data, a decentralised privacy-preserving AI framework for learning from multi-institute, multi-modality medical data, with Laith Alzubaidi. Alongside research he builds LLM-based agent systems as an independent full-stack AI engineer.
+Zhipeng He’s research centres on adversarial machine learning for tabular data, with a focus on imperceptibility, attack evaluation and model robustness. His postdoctoral work explores privacy-preserving, distributed healthcare AI. He also contributes to collaborations on electricity price forecasting and battery storage optimisation.
+
+He completed his PhD at QUT in 2026 with the thesis "Building Adversarially Robust Predictive Systems for Tabular Data", supervised by Chun Ouyang, Alistair Barros and Catarina Moreira.
 
 Research topics: Privacy-Preserving AI, Federated Learning, Adversarial Attacks, Robust ML, Reinforcement Learning, Explainable AI.
 
@@ -12,9 +14,11 @@ Research topics: Privacy-Preserving AI, Federated Learning, Adversarial Attacks,
 - [Blog](https://zhipenghe.me/blog/): Notes on machine learning, self-hosting and the tools in between.
 - [Research](https://zhipenghe.me/research/): Adversarial machine learning for tabular data, developing work in privacy-preserving healthcare AI, and collaborations in energy systems.
 - [Publications](https://zhipenghe.me/publications/): Journal and conference papers, preprints and theses, with links to PDFs, code and data.
-- [Repositories](https://zhipenghe.me/repositories/): Open-source code and GitHub activity.
+- [Repositories](https://zhipenghe.me/repositories/): Tools I have built and the code behind my papers.
 - [Slides](https://zhipenghe.me/slides/): Slides and posters from my talks, hosted at slides.zhipenghe.me
 - [Vitae](https://zhipenghe.me/vitae/): Education, appointments, teaching, academic service, awards and skills, with a downloadable PDF.
+
+- [Tabular adversarial machine learning](https://zhipenghe.me/research/tabular-adversarial-ml/): PhD research on imperceptibility, attack evaluation and on-manifold adversarial attacks, with links to the thesis and related papers
 
 ## Publications
 
@@ -102,6 +106,7 @@ Full list with abstracts; entries marked (selected) are the ones highlighted on 
 - Abstract: Business process predictive analytics exploit historical process execution logs, known as event logs, to generate predictions of running cases of a business process, such as next event or remaining time. In the state-of-the-art approaches, deep learning algorithms have attracted increasing attention and as a result deep learning-based prediction models become the mainstream of the research. Often encoding methods for event logs and neural network architectures have been considered as two factors that would impact models’ prediction performance. In fact, an event log, as the input data for prediction, also plays an important role in the predictive pipeline and should not be overlooked. However, there is no recent research concerning with the potential influence of event logs on prediction performance. This thesis aims to investigate how different event logs affect the performance of deep learning-based process prediction models. We propose and implement a benchmark on two different encoding methods and three Long Short-Term Memory (LSTM) models with seven real-life event logs for predicting next activity, next resource and next interval time. Based on the above benchmark, this thesis explores and analyses some key characteristics of event logs and extracts findings on relationships between the characteristics of event logs and performance of process prediction models.
 
 ## Blog posts
+- [ARC Points Planner: Mapping Your Grants Under the 13-Point Cap](https://zhipenghe.me/blog/2026/ARC-Research-Points-Planner/) (1 Dec 2026): An unofficial, browser-only planner for modelling multi-year ARC NCGP grant pipelines against the 13-point Research Points cap from 2027 to 2032.
 - [HPC in the AI Agent Era](https://zhipenghe.me/blog/2026/HPC-in-the-AI-Agent-Era/) (22 Sep 2026): Slides from my QUT School of Information Systems HDR workshop on HPC fundamentals, research workflows on Aqua, and working with AI agents through clear context, permissions and checks.
 - [No Distance Is Crossed Alone](https://zhipenghe.me/blog/2026/No-Distance-Is-Crossed-Alone/) (7 Aug 2026): My speech as Student Presenter at the QUT graduation ceremony on 31 July 2026, on the distances every graduate crosses and the people who close them.
 - [Code is Cheap. Show me the Prompts](https://zhipenghe.me/blog/2025/Code-is-Cheap/) (26 Jun 2025): Master AI-assisted development with practical prompting techniques and templates that actually work. Learn when AI shines and how to communicate effectively with coding assistants.
