@@ -1,12 +1,159 @@
-github_users:
-  - ZhipengHe
+# Content for the /repositories/ page.
+#   tools:    one entry with `featured: true` is shown large at the top; the rest
+#             become cards under "More tools", in the order listed. To feature a
+#             new tool, give it `featured: true` and remove the flag from the old
+#             one. `badge` (e.g. "New") and `highlights` are optional.
+#             `visual` is a screenshot (type: image) or a short code sample
+#             (type: code) shown in a window frame.
+#   research: paper code on a timeline, newest first.
+#   icons:    Font Awesome classes for link labels and research topics. Add a
+#             line here when you use a new label.
+# Links starting with "/" are site pages; everything else opens in a new tab.
 
-github_repos:
-  - ZhipengHe/QUT-Beamer-Theme
-  - ZhipengHe/Walltime-Chronicles
-  - ZhipengHe/Shared-and-Specialised-Attention-based-Interpretable-Models
-  - ZhipengHe/MIMIC-IV-event-log-extraction-for-ED
-  - ZhipengHe/Imperceptibility-of-Tabular-Adversarial-attack
-  - ZhipengHe/TabAttackBench
-  - ZhipengHe/VAE-TabAttack
-  - ZhipengHe/nemdatatools
+github_profile: https://github.com/ZhipengHe
+
+icons:
+  Open app: fa-solid fa-arrow-up-right-from-square
+  Read: fa-solid fa-book-open
+  Code: fa-brands fa-github
+  PyPI: fa-brands fa-python
+  Overleaf: fa-solid fa-leaf
+  Blog post: fa-regular fa-newspaper
+  Paper: fa-regular fa-file-lines
+  Dataset: fa-solid fa-database
+  Adversarial ML: fa-solid fa-shield-halved
+  Healthcare data: fa-solid fa-heart-pulse
+  Process mining: fa-solid fa-diagram-project
+
+tools:
+  - name: ARC Points Planner
+    featured: true
+    badge: New
+    kind: Web app · TypeScript
+    description: >-
+      Plan multi-year ARC NCGP grant pipelines against the 13-point Research Points cap, 2027 to 2032. See where every application locks points, test
+      funded and unfunded outcomes, and find what still fits.
+    highlights:
+      - Quarterly timeline and point-load chart
+      - "“What fits?” helper"
+      - Data stays in your browser
+    visual:
+      type: image
+      src: /assets/img/posts/arc-points-planner.jpg
+      alt: ARC Points Planner showing a grant timeline above a quarterly point-load chart with the 13-point cap line
+      frame_url: arc-points.zhipenghe.me
+    links:
+      - label: Open app
+        url: https://arc-points.zhipenghe.me
+      - label: Code
+        url: https://github.com/ZhipengHe/arc-research-points
+      - label: Blog post
+        url: /blog/2026/ARC-Research-Points-Planner/
+
+  - name: Walltime Chronicles
+    kind: Notes site
+    description: A PBS survival guide for QUT's Aqua HPC cluster, from mysterious errors to an eight-lesson crash course for newcomers.
+    visual:
+      type: image
+      src: /assets/img/repositories/walltime-chronicles.jpg
+      alt: Walltime Chronicles home page, titled A PBS Survival Guide
+      frame_url: zhipenghe.me/Walltime-Chronicles
+    links:
+      - label: Read
+        url: https://zhipenghe.me/Walltime-Chronicles/
+      - label: Code
+        url: https://github.com/ZhipengHe/Walltime-Chronicles
+
+  - name: nemdatatools
+    kind: Python package · PyPI
+    description: Fetch and resample Australian Energy Market Operator (AEMO) data for the National Electricity Market, across all archive tiers in one call.
+    visual:
+      type: code
+      file: quickstart.py
+      code: |-
+        $ pip install nemdatatools
+
+        import nemdatatools as ndt
+        prices = ndt.fetch("DISPATCHPRICE",
+            "2026/06/01", "2026/06/07")
+    links:
+      - label: Code
+        url: https://github.com/ZhipengHe/nemdatatools
+      - label: PyPI
+        url: https://pypi.org/project/nemdatatools/
+
+  - name: QUT Beamer Theme
+    kind: LaTeX template
+    description: A Beamer slide theme for Queensland University of Technology presentations.
+    visual:
+      type: code
+      file: slide.tex
+      code: |-
+        \documentclass{beamer}
+        \title{QUT Beamer Theme}
+        \institute{Queensland University
+          of Technology}
+        \usepackage{QUT}
+    links:
+      - label: Overleaf
+        url: https://www.overleaf.com/latex/templates/qut-beamer-theme/krhyqjpbcwzk
+      - label: Code
+        url: https://github.com/ZhipengHe/QUT-Beamer-Theme
+
+research:
+  - year: 2026
+    thread: Adversarial ML
+    name: TabAttackBench
+    venue: Expert Systems with Applications
+    description: A benchmark for adversarial attacks on tabular data.
+    links:
+      - label: Code
+        url: https://github.com/ZhipengHe/TabAttackBench
+      - label: Paper
+        url: /papers/tabattackbench/
+
+  - year: 2026
+    thread: Adversarial ML
+    name: VAE-TabAttack
+    venue: Applied Soft Computing
+    description: Crafting imperceptible on-manifold adversarial attacks for tabular data.
+    links:
+      - label: Code
+        url: https://github.com/ZhipengHe/VAE-TabAttack
+      - label: Paper
+        url: /papers/on-manifold-tabular-attacks/
+
+  - year: 2025
+    thread: Adversarial ML
+    name: Imperceptibility of Tabular Adversarial Attacks
+    venue: Intelligent Systems with Applications
+    description: An empirical analysis of how imperceptible adversarial attacks on tabular data really are.
+    links:
+      - label: Code
+        url: https://github.com/ZhipengHe/Imperceptibility-of-Tabular-Adversarial-attack
+      - label: Paper
+        url: /papers/imperceptibility-tabular-attacks/
+
+  - year: 2023
+    thread: Healthcare data
+    name: MIMICEL
+    venue: PhysioNet
+    description: Extraction of MIMICEL, an event log of Emergency Department visits built from MIMIC-IV.
+    links:
+      - label: Code
+        url: https://github.com/ZhipengHe/MIMIC-IV-event-log-extraction-for-ED
+      - label: Dataset
+        url: https://doi.org/10.13026/c9yj-1t90
+      - label: Paper
+        url: https://arxiv.org/abs/2505.19389
+
+  - year: 2022
+    thread: Process mining
+    name: Shared and Specialised Attention Models
+    venue: Knowledge-Based Systems
+    description: Interpretable models for business process prediction using shared and specialised attention mechanisms.
+    links:
+      - label: Code
+        url: https://github.com/ZhipengHe/Shared-and-Specialised-Attention-based-Interpretable-Models
+      - label: Paper
+        url: https://doi.org/10.1016/j.knosys.2022.108773
