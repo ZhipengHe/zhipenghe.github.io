@@ -1,10 +1,14 @@
 # Content for the /repositories/ page.
 #   tools:    one entry with `featured: true` is shown large at the top; the rest
-#             become cards under "More tools", in the order listed. To feature a
-#             new tool, give it `featured: true` and remove the flag from the old
-#             one. `badge` (e.g. "New") and `highlights` are optional.
+#             become cards under "More tools", in the order listed: things to
+#             use, then things to read, then things to install, newest first in
+#             each group. To feature a new tool, give it `featured: true` and
+#             remove the flag from the old one. `badge` (e.g. "New") and
+#             `highlights` are optional.
 #             `visual` is a screenshot (type: image) or a short code sample
-#             (type: code) shown in a window frame.
+#             (type: code) shown in a window frame. For a card, use a
+#             screenshot of the one part of the app worth showing (about 2:1),
+#             in assets/img/repositories/; it fills the card from the top-left.
 #   research: paper code on a timeline, newest first.
 #   icons:    Font Awesome classes for link labels and research topics. Add a
 #             line here when you use a new label.
@@ -18,7 +22,7 @@ icons:
   Code: fa-brands fa-github
   PyPI: fa-brands fa-python
   Overleaf: fa-solid fa-leaf
-  Blog post: fa-regular fa-newspaper
+  Blog: fa-regular fa-newspaper
   Paper: fa-regular fa-file-lines
   Dataset: fa-solid fa-database
   Adversarial ML: fa-solid fa-shield-halved
@@ -47,8 +51,39 @@ tools:
         url: https://arc-points.zhipenghe.me
       - label: Code
         url: https://github.com/ZhipengHe/arc-research-points
-      - label: Blog post
+      - label: Blog
         url: /blog/2026/ARC-Research-Points-Planner/
+
+  - name: Skilled Visa Points
+    badge: New
+    kind: Web app · TypeScript
+    description: Compare your Subclass 189, 190 or 491 score under the current points test with the reformed table that starts on 1 July 2027.
+    visual:
+      type: image
+      src: /assets/img/repositories/skilled-visa-points.jpg
+      alt: Skilled Visa Points calculator comparing a score of 75 under current law with 105 from 1 July 2027
+      frame_url: skilled-points.zhipe.ng
+    links:
+      - label: Open app
+        url: https://skilled-points.zhipe.ng
+      - label: Code
+        url: https://github.com/ZhipengHe/migration-points-test
+
+  - name: MiniMind Workbook
+    kind: Study notes
+    description: Fourteen lessons on how a small language model is built and trained, read from the code of MiniMind and run again to see what each part does.
+    visual:
+      type: image
+      src: /assets/img/repositories/minimind-workbook.jpg
+      alt: MiniMind Workbook Overview page, with the lesson list in the sidebar
+      frame_url: minimind.zhipenghe.me
+    links:
+      - label: Read
+        url: https://minimind.zhipenghe.me
+      - label: Code
+        url: https://github.com/ZhipengHe/minimind/tree/learn/learn
+      - label: Blog
+        url: /blog/2026/MiniMind-Workbook/
 
   - name: Walltime Chronicles
     kind: Notes site

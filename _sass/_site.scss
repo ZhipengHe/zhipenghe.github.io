@@ -864,11 +864,13 @@ footer.fixed-bottom {
     border-radius: 0;
     box-shadow: none;
 
-    // Show the top-left of the page at a readable size rather than the
-    // whole page shrunk to the card width.
+    // Card images are thumbnails cropped for the card (about 2:1), filling
+    // the space under the frame bar from the top-left.
     img {
-      width: 170%;
-      max-width: none;
+      width: 100%;
+      height: calc(100% - 28px);
+      object-fit: cover;
+      object-position: top left;
     }
   }
 
